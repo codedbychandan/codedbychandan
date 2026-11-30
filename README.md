@@ -1,146 +1,301 @@
 <div align="center">
 
-<!-- Animated Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00C853,100:0d1117&height=220&section=header&text=Chandan%20Rao&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Open%20Source%20Enthusiast&descSize=18&descAlignY=55&descColor=aaaaaa&animation=fadeIn" />
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ANIMATED HEADER WITH CUSTOM GRADIENT -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
-<!-- Typing Animation -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C853&center=true&vCenter=true&random=false&width=600&lines=Building+things+that+matter+%F0%9F%9A%80;React+%7C+Next.js+%7C+TypeScript+%7C+Python;Always+learning%2C+always+shipping;Open+Source+Contributor+%F0%9F%92%9A" alt="Typing SVG" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,30:0D1117,60:00C853,100:00FF6A&height=300&section=header&text=CHANDAN%20RAO&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=%E2%9A%A1%20Building%20the%20future%2C%20one%20commit%20at%20a%20time&descSize=16&descColor=8b949e&descAlignY=55&stroke=00C853&strokeWidth=1" width="100%" />
 
+<!-- Animated Badges Row -->
 <br/>
 
-<!-- Profile Views + Social Badges -->
-<img src="https://komarev.com/ghpvc/?username=codedbychandan&label=Profile%20Views&color=00C853&style=for-the-badge" alt="Profile Views" />
-&nbsp;
-<a href="https://github.com/codedbychandan?tab=followers">
-  <img src="https://img.shields.io/github/followers/codedbychandan?label=Followers&style=for-the-badge&color=0d1117&labelColor=0d1117&logo=github" alt="Followers" />
+![Profile Views](https://komarev.com/ghpvc/?username=codedbychandan&color=00C853&style=for-the-badge&label=VISITORS)
+&nbsp;&nbsp;
+[![GitHub](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/codedbychandan&query=$.public_repos&label=REPOS&style=for-the-badge&color=0d1117&labelColor=00C853&logo=github)](https://github.com/codedbychandan?tab=repositories)
+&nbsp;&nbsp;
+[![Followers](https://img.shields.io/github/followers/codedbychandan?label=FOLLOWERS&style=for-the-badge&color=0d1117&labelColor=00C853&logo=github)](https://github.com/codedbychandan?tab=followers)
+&nbsp;&nbsp;
+[![Stars](https://img.shields.io/github/stars/codedbychandan?label=TOTAL%20STARS&style=for-the-badge&color=0d1117&labelColor=00C853&logo=github)](https://github.com/codedbychandan?tab=repositories)
+
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ANIMATED TYPING -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+<div align="center">
+<br/>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=1000&color=00C853&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=700&height=100&lines=%3E+Full+Stack+Developer+%7C+Open+Source+Enthusiast;%3E+React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+Electron;%3E+Turning+coffee+into+production-ready+code+%E2%98%95" alt="Typing SVG" />
 </a>
 
 </div>
 
----
+<!-- Animated Divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-### 🧑‍💻 &nbsp;About Me
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ABOUT ME - TERMINAL STYLE -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
-```yaml
-name: Chandan Rao
-username: codedbychandan
-location: India 🇮🇳
-currently_learning: [ "React", "Next.js", "TypeScript", "Python" ]
-interests: [ "Web Development", "Open Source", "Desktop Apps" ]
-fun_fact: "I build tools I wish existed"
+<img align="right" width="320" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" />
+
+### &nbsp; `> whoami`
+
+```js
+const chandan = {
+    pronouns: "he" | "him",
+    location: "India 🇮🇳",
+    code: ["JavaScript", "TypeScript", "Python", "HTML", "CSS"],
+    tools: ["React", "Next.js", "Node.js", "Electron", "Vite"],
+    architecture: ["SPA", "MVC", "Serverless", "Desktop Apps"],
+    currentFocus: "Building production-grade web & desktop apps",
+    funFact: "I mass mass debug with console.log() and I'm proud 😎"
+};
 ```
 
----
+<br/>
 
-### 🛠️ &nbsp;Tech Stack
+- 🔭 &nbsp;Currently working on **[WhatsApp Export Viewer](https://github.com/codedbychandan/whatsapp-export-viewer)**
+- 🌱 &nbsp;Learning **Advanced React Patterns, System Design**
+- 💡 &nbsp;I love building tools that solve real-world problems
+- ⚡ &nbsp;Fun fact: **My code works, I just don't know why sometimes**
 
-<div align="center">
+<br clear="both"/>
 
-**Languages**
+<!-- Animated Divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Frameworks & Libraries**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-</div>
-
----
-
-### 📊 &nbsp;GitHub Stats
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- TECH ARSENAL - ANIMATED ICONS -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=codedbychandan&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00C853&icon_color=00C853&text_color=c9d1d9&ring_color=00C853" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=codedbychandan&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=00C853&ring=00C853&fire=00C853&currStreakLabel=00C853&sideLabels=c9d1d9&dates=555555" />
+### &nbsp; `> tech --stack`
 
 <br/>
 
-<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codedbychandan&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00C853&text_color=c9d1d9&langs_count=8" />
+**`// Languages`**
+
+<img src="https://skillicons.dev/icons?i=js,ts,python,html,css&theme=dark&perline=10" />
+
+<br/><br/>
+
+**`// Frameworks & Libraries`**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,electron,vite,express,redux&theme=dark&perline=10" />
+
+<br/><br/>
+
+**`// Tools & Platforms`**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,npm,figma,postman,linux&theme=dark&perline=10" />
+
+<br/><br/>
+
+**`// Databases`**
+
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,firebase&theme=dark&perline=10" />
 
 </div>
 
----
+<br/>
 
-### 🏆 &nbsp;GitHub Trophies
+<!-- Animated Divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- GITHUB STATS DASHBOARD -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=codedbychandan&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=10" />
+### &nbsp; `> stats --verbose`
+
+<br/>
+
+<!-- Row 1: Stats + Streak -->
+<a href="https://github.com/codedbychandan">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=codedbychandan&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00C853&icon_color=00C853&text_color=c9d1d9&ring_color=00C853&include_all_commits=true&count_private=true&custom_title=⚡%20GitHub%20Stats" />
+</a>
+<a href="https://github.com/codedbychandan">
+  <img width="49%" src="https://streak-stats.demolab.com?user=codedbychandan&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=00C853&ring=00C853&fire=FF6B00&currStreakLabel=00C853&sideLabels=c9d1d9&dates=555555&currStreakNum=ffffff&sideNums=ffffff" />
+</a>
+
+<br/><br/>
+
+<!-- Row 2: Languages + Score Card -->
+<a href="https://github.com/codedbychandan">
+  <img width="37%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codedbychandan&layout=donut-vertical&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00C853&text_color=c9d1d9&langs_count=8&custom_title=🔤%20Languages" />
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/codedbychandan">
+  <img width="55%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=codedbychandan&theme=github_dark" />
+</a>
+
+<br/><br/>
+
+<!-- Row 3: Productive Time + Commits per Repo -->
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=codedbychandan&theme=github_dark&utcOffset=5.5" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=codedbychandan&theme=github_dark" />
 
 </div>
 
----
+<br/>
 
-### 🐍 &nbsp;Contribution Snake
+<!-- Animated Divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- TROPHY SHELF -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
+### &nbsp; `> achievements --all`
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=codedbychandan&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=12&margin-h=12" />
+
+</div>
+
+<br/>
+
+<!-- Animated Divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- FEATURED PROJECTS -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+<div align="center">
+
+### &nbsp; `> projects --pinned`
+
+<br/>
+
+<a href="https://github.com/codedbychandan/whatsapp-export-viewer">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=codedbychandan&repo=whatsapp-export-viewer&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00C853&icon_color=00C853&text_color=c9d1d9&description_lines_count=2" />
+</a>
+<a href="https://github.com/codedbychandan/E-Shop">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=codedbychandan&repo=E-Shop&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00C853&icon_color=00C853&text_color=c9d1d9&description_lines_count=2" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/codedbychandan/travel-landing-page">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=codedbychandan&repo=travel-landing-page&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00C853&icon_color=00C853&text_color=c9d1d9&description_lines_count=2" />
+</a>
+
+</div>
+
+<br/>
+
+<!-- Animated Divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- CONTRIBUTION GRAPH + SNAKE -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+<div align="center">
+
+### &nbsp; `> contributions --graph`
+
+<br/>
+
+<!-- Activity Graph -->
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=codedbychandan&bg_color=0d1117&color=00C853&line=00C853&point=ffffff&area=true&area_color=00C85322&hide_border=true&custom_title=📊%20Contribution%20Timeline" />
+
+<br/><br/>
+
+### &nbsp; `> snake --eat-contributions` 🐍
+
+<br/>
+
+<!-- Snake Animation (needs GitHub Action - see setup below) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codedbychandan/codedbychandan/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codedbychandan/codedbychandan/output/github-snake.svg" />
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/codedbychandan/codedbychandan/output/github-snake.svg" />
+  <img alt="Snake eating contributions" src="https://raw.githubusercontent.com/codedbychandan/codedbychandan/output/github-snake-dark.svg" />
 </picture>
 
 </div>
 
-> 💡 *To enable the snake animation, add a GitHub Action. See setup instructions below.*
+<br/>
 
----
+<!-- Animated Divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-### 🚀 &nbsp;Featured Projects
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- CONNECT WITH ME -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<a href="https://github.com/codedbychandan/whatsapp-export-viewer">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=codedbychandan&repo=whatsapp-export-viewer&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00C853&icon_color=00C853&text_color=c9d1d9" />
+### &nbsp; `> connect --social`
+
+<br/>
+
+<a href="https://github.com/codedbychandan" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="https://github.com/codedbychandan/E-Shop">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=codedbychandan&repo=E-Shop&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00C853&icon_color=00C853&text_color=c9d1d9" />
+&nbsp;
+<a href="mailto:chandanrao2026@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://linkedin.com/in/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://twitter.com/" target="_blank">
+  <img src="https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://instagram.com/" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
 
 </div>
 
----
+<br/>
 
-### 📈 &nbsp;Activity Graph
-
-<div align="center">
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=codedbychandan&theme=github-compact&hide_border=true&bg_color=0d1117&color=00C853&line=00C853&point=ffffff&area=true&area_color=00C853" />
-
-</div>
-
----
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- RANDOM DEV QUOTE + JOKE -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-### 💬 &nbsp;Random Dev Quote
+### &nbsp; `> fortune | cowsay`
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
+<br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=true" />
 
 <br/><br/>
 
-<!-- Animated Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00C853,100:0d1117&height=120&section=footer" />
+<img src="https://readme-jokes.vercel.app/api?theme=github_dark&hideBorder&qColor=%2300C853&aColor=%23ffffff" alt="Dev Joke" />
+
+</div>
+
+<br/>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ANIMATED FOOTER -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=shark&color=0:000000,50:00C853,100:000000&height=140&section=footer&text=Thanks%20for%20visiting!%20⭐&fontSize=18&fontColor=ffffff&fontAlignY=70&animation=fadeIn" width="100%" />
+
+<br/>
+
+**If you like what I do, consider giving a ⭐ to my repos!**
+
+<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="40"> <em><b>Let's connect and build something amazing together!</b></em>
 
 </div>
