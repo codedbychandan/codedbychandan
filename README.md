@@ -1,138 +1,157 @@
+![Header](https://capsule-render.vercel.app/api?type=venom&height=260&text=CHANDAN&fontSize=75&fontColor=ffffff&color=0:09090b,100:27272a&stroke=ffffff&strokeWidth=0.5&animation=fadeIn&fontAlignY=45&desc=DEVELOPER%20%7C%20CREATOR%20%7C%20TECH%20ENTHUSIAST&descAlignY=65&descSize=15)
 
+<div align="center">
 
-\<div align="center">
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=A1A1AA&center=true&vCenter=true&width=650&lines=Turning+ideas+into+digital+experiences.;Building+modern+web+applications.;Exploring+AI+and+software+engineering.;Always+learning.+Always+building.)](https://git.io/typing-svg)
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&height=250&text=Chandan&fontSize=75&fontColor=ffffff&color=0:09090b,100:27272a&stroke=ffffff&strokeWidth=0.5&animation=fadeIn&fontAlignY=45&desc=Developer%20%7C%20Problem%20Solver%20%7C%20Tech%20Enthusiast&descAlignY=65&descSize=17](https://capsule-render.vercel.app/api?type=venom\&height=250\&text=Chandan\&fontSize=75\&fontColor=ffffff\&color=0:09090b,100:27272a\&stroke=ffffff\&strokeWidth=0.5\&animation=fadeIn\&fontAlignY=45\&desc=Developer%20%7C%20Problem%20Solver%20%7C%20Tech%20Enthusiast\&descAlignY=65\&descSize=17)" width="100%"/>
+[![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codedbychandan)
+[![Repositories](https://img.shields.io/badge/Repositories-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codedbychandan?tab=repositories)
 
-\<br/>
-
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=A1A1AA&center=true&vCenter=true&width=600&lines=Building+Ideas+Into+Reality.;Full+Stack+Development+Enthusiast.;Learning+Something+New+Every+Day.;Exploring+AI+%26+Modern+Technology](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=19\&duration=3000\&pause=1000\&color=A1A1AA\&center=true\&vCenter=true\&width=600\&lines=Building+Ideas+Into+Reality.;Full+Stack+Development+Enthusiast.;Learning+Something+New+Every+Day.;Exploring+AI+%26+Modern+Technology)." alt="Typing Animation"/>
-
-\<br/>\<br/>
-
-\<a href="[https://github.com/YOUR_USERNAME](https://github.com/codedbychandan)"> \<img src="[https://img.shields.io/badge/GitHub-Profile-18181B?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-18181B?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://github.com/YOUR_USERNAME?tab=repositories](https://github.com/YOUR_USERNAME?tab=repositories)"> \<img src="[https://img.shields.io/badge/Explore-Projects-18181B?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore-Projects-18181B?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
-
-\<br/>\<br/>
-
-\</div>
+</div>
 
 ---
 
-## `01 / ABOUT ME`
+# 01. About Me
 
-\<img align="right" width="250" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent&hide_border=true&title_color=ffffff&text_color=a1a1aa](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=transparent\&hide_border=true\&title_color=ffffff\&text_color=a1a1aa)"/>
+### Hey, I'm Chandan Rao.
+
+A developer passionate about building digital products, exploring emerging technologies, and turning ideas into practical solutions.
+
+I'm currently pursuing BCA and continuously improving my skills in programming, web development, and software engineering.
 
 ```yaml
-name: Chandan
-role: Developer & Tech Enthusiast
+name: Chandan Rao
+username: codedbychandan
 education: BCA
 
-currently_learning:
+focus:
+  - Web Development
+  - Full Stack Engineering
+  - Artificial Intelligence
+  - Software Development
+
+currently_exploring:
   - Python
   - JavaScript
   - React
-  - Full Stack Development
+  - Node.js
   - Data Structures & Algorithms
 
-interests:
-  - Artificial Intelligence
-  - Web Development
-  - Software Engineering
-  - Building Real World Projects
-
-mindset: "Learn. Build. Improve. Repeat."
+philosophy: "Learn. Build. Experiment. Repeat."
 ```
 
-I am a developer who enjoys exploring technology, understanding how things work, and turning ideas into functional products.
-
-Currently focused on strengthening my programming fundamentals and building practical projects across web development and AI.
-
-**My philosophy:** Don't just use technology. Understand it. Build with it.
+> I believe in understanding how things work, not just making them work.
 
 ---
 
-## `02 / TECH STACK`
+# 02. Technologies & Tools
 
-\<div align="center">
+**Languages**
 
-### Languages
+![Python](https://skillicons.dev/icons?i=python)
+![JavaScript](https://skillicons.dev/icons?i=js)
+![C](https://skillicons.dev/icons?i=c)
+![CPP](https://skillicons.dev/icons?i=cpp)
+![HTML](https://skillicons.dev/icons?i=html)
+![CSS](https://skillicons.dev/icons?i=css)
 
-\<img src="[https://skillicons.dev/icons?i=python,js,c,cpp,html,css,sql&theme=dark](https://skillicons.dev/icons?i=python,js,c,cpp,html,css,sql\&theme=dark)" />
+**Frontend & Backend**
 
-### Frameworks & Tools
+![React](https://skillicons.dev/icons?i=react)
+![NodeJS](https://skillicons.dev/icons?i=nodejs)
+![Express](https://skillicons.dev/icons?i=express)
+![Tailwind](https://skillicons.dev/icons?i=tailwind)
+![Bootstrap](https://skillicons.dev/icons?i=bootstrap)
 
-\<img src="[https://skillicons.dev/icons?i=react,nodejs,express,tailwind,bootstrap,mysql,mongodb&theme=dark](https://skillicons.dev/icons?i=react,nodejs,express,tailwind,bootstrap,mysql,mongodb\&theme=dark)" />
+**Database & Development Tools**
 
-### Development Environment
-
-\<img src="[https://skillicons.dev/icons?i=vscode,git,github,linux,figma,postman&theme=dark](https://skillicons.dev/icons?i=vscode,git,github,linux,figma,postman\&theme=dark)" />
-
-\</div>
-
----
-
-## `03 / FEATURED PROJECTS`
-
-\<div align="center">
-
-\<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
-\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=Friday&theme=transparent&hide_border=true&title_color=ffffff&text_color=a1a1aa&icon_color=ffffff](https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME\&repo=Friday\&theme=transparent\&hide_border=true\&title_color=ffffff\&text_color=a1a1aa\&icon_color=ffffff)"/>
-\</a>
-
-\<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
-\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=TypeFlow&theme=transparent&hide_border=true&title_color=ffffff&text_color=a1a1aa&icon_color=ffffff](https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME\&repo=TypeFlow\&theme=transparent\&hide_border=true\&title_color=ffffff\&text_color=a1a1aa\&icon_color=ffffff)"/>
-\</a>
-
-\</div>
-
-> Replace these sample repository names with your actual projects.
+![MySQL](https://skillicons.dev/icons?i=mysql)
+![MongoDB](https://skillicons.dev/icons?i=mongodb)
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
+![VS Code](https://skillicons.dev/icons?i=vscode)
+![Linux](https://skillicons.dev/icons?i=linux)
 
 ---
 
-## `04 / GITHUB STATISTICS`
+# 03. Selected Projects
 
-\<div align="center">
+A collection of things I've been building and experimenting with.
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true&title_color=ffffff&text_color=a1a1aa&icon_color=ffffff&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=ffffff\&text_color=a1a1aa\&icon_color=ffffff\&include_all_commits=true)"/>
+### 01 — E-Shop
 
-\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=transparent&hide_border=true&ring=ffffff&fire=ffffff&currStreakLabel=ffffff](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME\&theme=transparent\&hide_border=true\&ring=ffffff\&fire=ffffff\&currStreakLabel=ffffff)"/>
+A modern full-stack e-commerce platform built with Next.js, TypeScript, and Tailwind CSS.
 
-\<br/>\<br/>
+[Explore Repository →](https://github.com/codedbychandan/E-Shop)
 
-\<img width="75%" src="[https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=00000000&color=a1a1aa&line=ffffff&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME\&bg_color=00000000\&color=a1a1aa\&line=ffffff\&point=ffffff\&area=true\&hide_border=true)"/>
+### 02 — WhatsApp Export Viewer
 
-\</div>
+An offline-first WhatsApp chat export viewer featuring media playback, links gallery, and WhatsApp-styled PDF/HTML exports.
+
+[Explore Repository →](https://github.com/codedbychandan/whatsapp-export-viewer)
+
+### 03 — Travel Landing Page
+
+A responsive travel-themed landing page focused on clean layout and web design.
+
+[Explore Repository →](https://github.com/codedbychandan/travel-landing-page)
+
+### More Projects
+
+[![Explore All Projects](https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-ffffff?style=for-the-badge&logo=github&logoColor=black)](https://github.com/codedbychandan?tab=repositories)
 
 ---
 
-## `05 / CONTRIBUTION GRAPH`
+# 04. GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Contribution Snake Animation"/>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=codedbychandan&show_icons=true&hide_border=true&bg_color=09090b&title_color=ffffff&text_color=a1a1aa&icon_color=ffffff&include_all_commits=true)
 
-\</div>
+![GitHub Streak](https://streak-stats.demolab.com?user=codedbychandan&theme=transparent&hide_border=true&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=a1a1aa&dates=71717a)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=codedbychandan&layout=compact&hide_border=true&bg_color=09090b&title_color=ffffff&text_color=a1a1aa)
+
+</div>
 
 ---
 
-## `06 / CONNECT WITH ME`
+# 05. Contribution Activity
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)"> \<img src="[https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=codedbychandan&bg_color=09090b&color=a1a1aa&line=ffffff&point=ffffff&area=true&hide_border=true)
 
-\<a href="[https://linkedin.com/in/YOUR_LINKEDIN](https://linkedin.com/in/YOUR_LINKEDIN)"> \<img src="[https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+</div>
 
-\<a href="mailto\:YOUR_EMAIL"> \<img src="[https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-18181B?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+---
 
-\<br/>\<br/>
+# 06. Contribution Snake
 
-\<img src="[https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=71717a&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=YOUR_USERNAME\&style=flat-square\&color=71717a\&label=PROFILE+VIEWS)"/>
+<div align="center">
 
-\<br/>\<br/>
+![Contribution Snake](https://raw.githubusercontent.com/codedbychandan/codedbychandan/output/github-contribution-grid-snake-dark.svg)
 
-### "Building today what I imagined yesterday."
+</div>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:27272a,100:09090b&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:27272a,100:09090b\&height=100\&section=footer)"/>
+---
 
-\</div>
+# 07. Let's Connect
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codedbychandan)
+
+[![Email](https://img.shields.io/badge/Contact_Me-18181B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=codedbychandan&style=flat-square&color=71717a&label=PROFILE+VIEWS)
+
+<br/>
+
+**Building something meaningful, one commit at a time.**
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:27272a,100:09090b&height=110&section=footer)
+
+</div>
